@@ -28,7 +28,7 @@ REPOS = [
     "https://github.com/buildthehomelab/wow-mod-ah-bot-plus",
     "https://github.com/buildthehomelab/wow-mod-retail-ah",
     "https://github.com/buildthehomelab/wow-mod-retail-professions",
-    "https://github.com/buildthehomelab/wow-mod-quest-map",
+    "https://github.com/NethanosGit/wow-mod-quest-map",
     "https://github.com/buildthehomelab/wow-mod-forever-journal",
     "https://github.com/buildthehomelab/wow-mod-guild-levels",
     "https://github.com/buildthehomelab/wow-addon-DragonUI",
