@@ -11,6 +11,7 @@ GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN")
 
 REPOS = [
     "https://github.com/Grimfeather/azerothcore-wotlk",
+    "https://github.com/mod-playerbots/azerothcore-wotlk",
     "https://github.com/Grimfeather/mod-individual-progression",
     "https://github.com/mod-playerbots/mod-playerbots",
     "https://github.com/hermensbas/mod_weather_vibe",
