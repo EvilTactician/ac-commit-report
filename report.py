@@ -36,7 +36,8 @@ REPOS = [
     "https://github.com/Hokken/mod-llm-chatter",    
     "https://github.com/NeticSoul/Skada-WotLK-Netic",
     "https://github.com/jrad7/mod-dungeon-clear-addon",
-    "https://github.com/NethanosGit/DialogueUI_335",   
+    "https://github.com/NethanosGit/DialogueUI_335",
+    "https://github.com/azerothcore/mod-guildhouse",
 ]
 
 def get_repo_from_url(url):
