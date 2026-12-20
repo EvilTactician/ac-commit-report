@@ -23,6 +23,7 @@ REPOS = [
     "https://github.com/Wishmaster117/mod-multibot-bridge",
     "https://github.com/Wishmaster117/MultiBot-Chatless",
     "https://github.com/pangolp/mod-quest-loot-party",
+    "https://github.com/Tntdruid/mod-questparty",
     "https://github.com/buildthehomelab/mod-reagent-bank-account",
     "https://github.com/Zerathane/mod-token-turnin",
     "https://github.com/buildthehomelab/wow-mod-transmog-plus",
